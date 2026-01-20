@@ -1,0 +1,2 @@
+git config --global user.name "username de votre compte github"
+git config --global  user.email "email de votre compte github"
